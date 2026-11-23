@@ -14,7 +14,13 @@
   Vytvorte cyklus od 50 do -20
   a vypíšte všetky čísla v postupnosti 0,5
   Výsledok: 50, 49,5, 49, 48,5 ... -19,5, -20
-  */
+  
+  
+  echo "Výsledok: 50";
+  for($i = 50; $i >= -20; $i = $i - 0.5){
+    echo $i . " ";
+  }
+    */
 
   // ÚLOHA 2
   /*
@@ -26,6 +32,22 @@
   Súčet nepárnych: 23 + 23 + 5 = 51
   */
 
+  $pole = array(4, 23, 56, 23, 5, 66, 12, 2);
+  $sucetParnych = 0;
+  $sucetNeparnych = 0;
+  for($i = 0; $i <= 7; $i++){
+    if($pole[$i] % 2 == 0){
+      if($pole[$i] != $pole[7]){
+        echo $pole[$i] . "+";
+      }else{
+        echo $pole[$i];
+      }
+      $sucetParnych = $sucetParnych + $pole[$i];
+    }else{
+       $sucetNeparnych = $sucetNeparnych + $pole[$i];
+    }
+  }
+
   // ÚLOHA 3
   /*
   V cykle načítajte 10 náhodných čísel 
@@ -35,6 +57,21 @@
   Napr. vygenerované [0,1,1,0,1,0,1,0,0,0] 
   Výsledok: [•(R), •(G),•(G), •(R), ...]
   */
+  $cisla = [];
+  $znak = "•";
+  
+  for($i = 0; $i < 10; $i++){
+    $cisla[] = rand(0, 1);
+    if($cisla[$i] == 0){
+      echo "<span style='color:red'>•</span>";
+    }else{
+      echo "<span style='color:green'>•</span>";
+    }
+  }
+
+
+
+
 
   // ÚLOHA 4 (Trošku hard)
   /*
@@ -51,5 +88,6 @@
   */
   
   ?>
+  <span style="color:red"></span>
 </body>
 </html>
