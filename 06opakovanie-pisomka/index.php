@@ -59,7 +59,7 @@
   */
   $cisla = [];
   $znak = "•";
-  
+
   for($i = 0; $i < 10; $i++){
     $cisla[] = rand(0, 1);
     if($cisla[$i] == 0){
@@ -68,6 +68,7 @@
       echo "<span style='color:green'>•</span>";
     }
   }
+
 
 
 
@@ -86,6 +87,53 @@
   Vstup: nums = [3,2,4], target = 6
   Výstup: [1,2]
   */
+
+
+  // Úloha 1 PÍSOMKA 
+  echo "<h2>Písomka</h2></br>";
+
+  // Úloha 2 PÍSOMKA 
+  $body = rand(0,100);
+
+  if($body <= 100 && $body > 90){
+    echo "1";
+  }else if($body < 99 && $body > 80){
+    echo "2";
+  }
+  echo "</br>";
+
+  // Úloha 3 PÍSOMKA 
+  $sucet = 0;
+  for($i = 1; $i <= 40; $i++){
+    if($i % 4 == 0){
+      $sucet += $i;
+    }  
+  }
+  echo $sucet;
+  echo "</br>";
+
+  // Úloha 4 PÍSOMKA
+  for($j = 50; $j > -10; $j = $j - 5){
+    if($j != -10){
+      echo $j . ",";
+    }else{
+      echo $j;
+    }
+  }
+  echo "</br>";
+
+  // Úloha 5 BONUS
+  echo "Úloha 5 BONUS: ";
+  $pole = array(5, 1, 8, 3, 12);
+  $target = 11;
+
+  for($x = 0; $x <= 4; $x++){
+    for($y = 0; $y <= 4; $y++){
+      if($pole[$x] + $pole[$y] == $target){
+        echo $x . " " . $y . " ";
+      }
+    }
+  }
   
   ?>
   <span style="color:red"></span>
