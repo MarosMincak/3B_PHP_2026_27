@@ -14,14 +14,24 @@
      *****
     *******
    *********
-
       ***
       ***
   */
   $vyska = 5;
 
-  for($i = 0; $i < $vyska; $i++){
+  // Výška stromu
+  for($i = 0; $i <= $vyska; $i++){
+      // Medzera
+      for($j = 0; $j < $vyska - $i; $j++){
+        echo "&nbsp&nbsp";
+      }
+
+      // Hviezdičky
+      for($k = 0; $k < (2 * $i) - 1; $k++){
+        echo "*";
+      }
     
+      echo "<br>";
   }
 
     
